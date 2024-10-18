@@ -47,8 +47,8 @@ All commands are available via the following Keyboard shortcuts:
   suggested. Commits with no description are ignored.
 
 *Alt-N:* **new-before**
-  Use `jj new --insert-before` to create and insert a new commit before the 
-  currently selected revision.
+  Use `jj new --insert-before` to create and insert a new revision before the 
+  currently selected revision (or divergent commit).
 
 *Alt-Q:* **squash-into-parent**
   Use `jj squash` to move the changes from the currently selected revision into 
@@ -101,9 +101,9 @@ All commands are available via the following Keyboard shortcuts:
   Use `jj describe` to describe the currently selected revision.
 
 *Ctrl-E:* **edit-workspace**
-  Use `jj {edit|new}` to set the currently selected revision as the 
-  working-copy revision. Will create a new commit if the selected revision is 
-  immutable.
+  Use `jj {edit|new}` to set the currently selected revision (or divergent 
+  commit) as the working-copy revision. Will create a new empty commit if the 
+  selected revision is immutable.
 
 *Ctrl-F:* **file-editor**
   Use `jj edit` to switch to the currently selected revision and opens the 
@@ -118,7 +118,8 @@ All commands are available via the following Keyboard shortcuts:
   selected revision.
 
 *Ctrl-N:* **new**
-  Use `jj new` to create a new commit on top of the currently selected revision.
+  Use `jj new` to create a new revision on top of the currently selected 
+  revision (or divergent commit).
 
 *Ctrl-O:* **op-log**
   Use `jj op log` to browse the recent operations log. Use hotkeys to change 
