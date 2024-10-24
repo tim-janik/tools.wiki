@@ -85,7 +85,8 @@ All commands are available via the following Keyboard shortcuts:
   revision with the revision immediately before it.
 
 *Alt-Z:* **undo**
-  Use `jj op undo` to undo the last operation performed by `jj`.
+  Use `jj op undo` to undo the last operation performed by `jj` that was not in 
+  itself undone or an undo operation.
 
 *Ctrl-↑:* **preview-up**
   Scroll the preview window.
@@ -138,5 +139,3 @@ All commands are available via the following Keyboard shortcuts:
 
 *Ctrl-V:* **gitk**
   Start `gitk` to browse the *Git* history of the repository.
-
-*recent7:* **default revset**
